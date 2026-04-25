@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fruit Love Island</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>💖 FRUIT LOVE ISLAND 💖</h1>
+      <p class="tagline">The Billion-Dollar Villa Experience (Prototype v2.0)</p>
+      <div class="meta">
+        <span id="episodeBadge">Episode 1 / 10</span>
+        <span id="phaseBadge">Morning</span>
+        <span id="zoneBadge">Main Villa</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel stats">
+        <h2>Player Metrics</h2>
+        <div class="meter"><label>Loyalty</label><progress id="loyalty" max="100" value="50"></progress><span id="loyaltyValue">50</span></div>
+        <div class="meter"><label>Influence</label><progress id="influence" max="100" value="50"></progress><span id="influenceValue">50</span></div>
+        <div class="meter"><label>Public Favorite</label><progress id="publicFav" max="100" value="50"></progress><span id="publicFavValue">50%</span></div>
+        <div class="meter"><label>Drama Score</label><progress id="drama" max="6000" value="0"></progress><span id="dramaValue">0</span></div>
+        <p id="dramaTier" class="tier">Chill villa vibes</p>
+      </section>
+
+      <section class="panel dialogue">
+        <h2 id="sceneTitle">Morning Catch-Up</h2>
+        <p id="narrator" class="narrator">Narrator: Welcome to the villa — where everyone's types on paper, until their head gets turned. 👀</p>
+        <div id="choices" class="choices"></div>
+        <button id="advanceBtn" class="primary">Advance Phase</button>
+      </section>
+
+      <section class="panel cast">
+        <h2>Islanders</h2>
+        <div id="castCards" class="cards"></div>
+      </section>
+
+      <section class="panel world">
+        <h2>Explore Villa Zones</h2>
+        <div id="zones" class="zones"></div>
+      </section>
+
+      <section class="panel events">
+        <h2>Episode Timeline</h2>
+        <ol id="timeline"></ol>
+      </section>
+    </main>
+
+    <footer>
+      <button id="saveBtn">Save Season</button>
+      <button id="loadBtn">Load Save</button>
+      <button id="resetBtn">Reset</button>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
