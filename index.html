@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Fruit Love Island — Instant Play</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar glass">
+        <h1>💖 FRUIT LOVE ISLAND</h1>
+        <div class="badges">
+          <span id="episodeBadge">Episode 1/10</span>
+          <span id="phaseBadge">Morning</span>
+          <span id="zoneBadge">Main Villa</span>
+          <span id="fpsBadge">FPS: 60</span>
+        </div>
+      </header>
+
+      <section class="arena glass">
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Fruit Love Island world"></canvas>
+        <div class="hudOverlay">
+          <div id="prompt">Move with WASD/Arrows. Press E to chat. Tap joystick on mobile.</div>
+          <div id="phoneToast" class="hidden">📱 I GOT A TEXT!</div>
+        </div>
+
+        <div id="mobileControls" class="mobile hidden" aria-hidden="true">
+          <div id="joystick" class="joystick"><div id="stick" class="stick"></div></div>
+          <button id="interactBtn">Talk / Action</button>
+        </div>
+      </section>
+
+      <section class="columns">
+        <article class="panel glass">
+          <h2>Villa Systems</h2>
+          <div class="meter"><label>Loyalty</label><progress id="loyalty" max="100" value="50"></progress><span id="loyaltyVal">50</span></div>
+          <div class="meter"><label>Influence</label><progress id="influence" max="100" value="50"></progress><span id="influenceVal">50</span></div>
+          <div class="meter"><label>Public</label><progress id="public" max="100" value="50"></progress><span id="publicVal">50</span></div>
+          <div class="meter"><label>Drama</label><progress id="drama" max="6000" value="0"></progress><span id="dramaVal">0</span></div>
+          <p id="dramaTier">Tier: Chill villa vibes</p>
+          <div class="actions">
+            <button id="nextPhase">Advance Phase</button>
+            <button id="startChallenge">Play Challenge</button>
+            <button id="saveBtn">Save</button>
+            <button id="loadBtn">Load</button>
+            <button id="resetBtn">Reset</button>
+          </div>
+        </article>
+
+        <article class="panel glass dialogue">
+          <h2 id="sceneTitle">Morning — First Impressions</h2>
+          <p id="narrator">Narrator: Welcome to paradise, where every fruit says they're loyal… until Casa Amor.</p>
+          <div id="choices" class="choices"></div>
+        </article>
+
+        <article class="panel glass">
+          <h2>Islanders</h2>
+          <div id="cast" class="cast"></div>
+        </article>
+
+        <article class="panel glass">
+          <h2>Episode Feed</h2>
+          <ol id="feed" class="feed"></ol>
+        </article>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
